@@ -50,7 +50,7 @@ Copy the skill folder into your project (or into `~/.claude/skills/` to use it i
 ```bash
 mkdir -p .claude/skills/python-code-review
 curl -L -o .claude/skills/python-code-review/SKILL.md \
-  https://raw.githubusercontent.com/Sagar6226/python-code-review/main/.claude/skills/python-code-review/SKILL.md
+  https://raw.githubusercontent.com/Sagar6226/python-prod-readiness-review/main/.claude/skills/python-code-review/SKILL.md
 ```
 
 Then, inside Claude Code in your repo, run:
