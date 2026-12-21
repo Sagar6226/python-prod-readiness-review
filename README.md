@@ -2,7 +2,7 @@
 
 One prompt that reviews your **whole Python repo** (not just the diff) before it goes to production, and tells you GO, GO WITH CONDITIONS or NO-GO.
 
-Use it as a plain prompt in any AI coding assistant, or install it as a Claude Code skill and run `/python-code-review`.
+Use it as a plain prompt in any AI coding assistant, or install it as a Claude Code skill and run `/python-prod-readiness-review`.
 
 ## What it checks (16 areas)
 
@@ -48,18 +48,18 @@ Use it as a plain prompt in any AI coding assistant, or install it as a Claude C
 Copy the skill folder into your project (or into `~/.claude/skills/` to use it in every project):
 
 ```bash
-mkdir -p .claude/skills/python-code-review
-curl -L -o .claude/skills/python-code-review/SKILL.md \
-  https://raw.githubusercontent.com/Sagar6226/python-prod-readiness-review/main/.claude/skills/python-code-review/SKILL.md
+mkdir -p .claude/skills/python-prod-readiness-review
+curl -L -o .claude/skills/python-prod-readiness-review/SKILL.md \
+  https://raw.githubusercontent.com/Sagar6226/python-prod-readiness-review/main/.claude/skills/python-prod-readiness-review/SKILL.md
 ```
 
 Then, inside Claude Code in your repo, run:
 
 ```
-/python-code-review
+/python-prod-readiness-review
 ```
 
-or `/python-code-review release mode` before a release.
+or `/python-prod-readiness-review release mode` before a release.
 
 The skill is set to run only when you call it (`disable-model-invocation: true`), so it never starts a review on its own.
 
@@ -68,7 +68,7 @@ The skill is set to run only when you call it (`disable-model-invocation: true`)
 | File | What it is |
 | --- | --- |
 | [`prompt.md`](prompt.md) | The full review prompt, ready to paste |
-| [`.claude/skills/python-code-review/SKILL.md`](.claude/skills/python-code-review/SKILL.md) | The same prompt as a Claude Code skill |
+| [`.claude/skills/python-prod-readiness-review/SKILL.md`](.claude/skills/python-prod-readiness-review/SKILL.md) | The same prompt as a Claude Code skill |
 
 ## A note
 
